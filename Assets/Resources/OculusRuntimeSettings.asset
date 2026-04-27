@@ -20,5 +20,5 @@ MonoBehaviour:
   telemetryProjectGuid: ac294ead-53b5-467e-9e99-9999632f9f87
   bodyTrackingFidelity: 1
   bodyTrackingJointSet: 0
-  allowVisibilityMesh: 0
+  allowVisibilityMesh: 1
   QuestVisibilityMeshOverriden: 0
